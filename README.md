@@ -4,6 +4,8 @@
 
 <p align="center"><a href="https://github.com/alain-aws-cloud/alain-aws-cloud/blob/main/images/parcours-reseau.png"><img src="images/parcours-reseau.png" alt="Parcours : dessinateur fibre optique, titre TSSR, stage chez PC Halle. Compétences : réseau Cisco, sécurité, Windows Server, Linux, virtualisation, cloud AWS" width="100%"></a></p>
 
+<p align="center"><a href="https://github.com/alain-aws-cloud/homelab-notes/blob/main/stage/experience-terrain.md"><img src="images/experience-terrain.png" alt="Expérience terrain : 140 interventions pour 19 entreprises en 7 semaines. Réseau et VPN FortiGate, sauvegarde Veeam, support Office, impression, migration Windows 11, sécurité" width="100%"></a></p>
+
 ---
 
 ### À propos
