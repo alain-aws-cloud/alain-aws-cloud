@@ -1,16 +1,29 @@
-## Hi there 👋
+# Alain Appart
 
-<!--
-**alain-aws-cloud/alain-aws-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Technicien Systèmes et Réseaux** (titre professionnel TSSR) · Tanger / Casablanca, Maroc
 
-Here are some ideas to get you started:
+Je viens du terrain : stage de support et de dépannage informatique chez PC Halle à Tanger, et auparavant dessinateur fibre optique (FTTH). Ce GitHub regroupe mes notes de lab et mes projets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Compétences
+
+| Domaine | Outils et technologies |
+|---|---|
+| Systèmes | Windows Server, Active Directory, GPO, DHCP, DNS · Linux (Debian, Amazon Linux) |
+| Réseaux | Cisco (VLAN, ACL, NAT/PAT, HSRP, EtherChannel) · Packet Tracer · TCP/IP |
+| Support | Dépannage postes et imprimantes, Microsoft 365, GLPI (ticketing et inventaire) |
+| Supervision | Nagios, Zabbix (en cours) |
+| Virtualisation | VMware ESXi / Workstation, Hyper-V |
+| Cloud | AWS : EC2, Lambda, DynamoDB, IAM |
+| Scripting | Bash, PowerShell |
+
+En préparation : **CCNA** (Cisco Certified Network Associate).
+
+## Projets
+
+- [homelab-notes](https://github.com/alain-aws-cloud/homelab-notes) : mes notes de lab et de formation TSSR (Linux avec OverTheWire Bandit, réseau, systèmes)
+- [cloud-portfolio](https://github.com/alain-aws-cloud/cloud-portfolio) : site déployé sur AWS (EC2 + Apache) avec un compteur de visites serverless (Lambda + DynamoDB)
+- [cuppngo-site](https://github.com/alain-aws-cloud/cuppngo-site) : site vitrine réalisé pour un client, en ligne
+
+## Contact
+
+alain.appart.pro@gmail.com
