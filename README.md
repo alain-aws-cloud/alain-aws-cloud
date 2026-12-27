@@ -31,7 +31,7 @@
 
 | Projet | Description |
 |---|---|
-| [homelab-notes](https://github.com/alain-aws-cloud/homelab-notes) | Notes de lab et de formation TSSR : Linux (OverTheWire Bandit), réseau, systèmes |
+| [homelab-notes](https://github.com/alain-aws-cloud/homelab-notes) | Mes projets avec captures : Cisco (ACL, NAT, HSRP), pfSense, Active Directory, Linux, GLPI, ESXi |
 | [cloud-portfolio](https://github.com/alain-aws-cloud/cloud-portfolio) | Site déployé sur AWS (EC2 + Apache) avec un compteur de visites serverless (Lambda + DynamoDB) |
 | [cuppngo-site](https://github.com/alain-aws-cloud/cuppngo-site) | Site vitrine réalisé pour un client, en ligne sur [cuppngo.com](https://cuppngo.com) |
 
