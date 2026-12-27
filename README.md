@@ -2,7 +2,7 @@
 <h3 align="center">Technicien Systèmes et Réseaux · titre professionnel TSSR</h3>
 <p align="center">Tanger / Casablanca, Maroc · Support utilisateurs, administration systèmes et réseaux</p>
 
-<p align="center"><a href="https://github.com/alain-aws-cloud/alain-aws-cloud/blob/main/images/parcours.png"><img src="images/parcours.png" alt="Parcours : dessinateur fibre optique, titre TSSR, stage chez PC Halle. Compétences : réseau Cisco, sécurité, Windows Server, Linux, virtualisation, cloud AWS" width="100%"></a></p>
+<p align="center"><a href="https://github.com/alain-aws-cloud/alain-aws-cloud/blob/main/images/parcours-reseau.png"><img src="images/parcours-reseau.png" alt="Parcours : dessinateur fibre optique, titre TSSR, stage chez PC Halle. Compétences : réseau Cisco, sécurité, Windows Server, Linux, virtualisation, cloud AWS" width="100%"></a></p>
 
 ---
 
